@@ -4,7 +4,7 @@ QuantumFlux is a mod for Minecraft version 1.7.10 that tries to improve the tran
 Information on specific items can be found using the list on the right.
 
 ### Links
-* [CurseForge - Download it here]http://minecraft.curseforge.com/mc-mods/228609-quantumflux
+* [CurseForge - Download it here](http://minecraft.curseforge.com/mc-mods/228609-quantumflux)
 * [CoFH Lib - Dependency](http://www.curse.com/mc-mods/minecraft/220333-cofhlib)
 * [Forum Post](https://bitly.com/19gUP8j)
 * [Submit Bugs](https://github.com/joekaiser/QuantumFlux/issues)
