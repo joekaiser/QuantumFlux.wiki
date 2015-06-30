@@ -1,4 +1,3 @@
-# Quibit Cluster
 
 Quibit Clusters are able to store RF internally to be used later. There are 5 tiers available - each one a slight improvement over the previous.
 
