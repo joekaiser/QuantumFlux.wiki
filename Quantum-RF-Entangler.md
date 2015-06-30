@@ -7,4 +7,4 @@ The Entangler is locked to whoever places the block and is able to store 100,000
 The Entangler is a very generous when it comes to providing power and works on a "first come, first serve" basis. If some of your Excitiers are not getting power then you probably do not have enough power going into the Redflux Field.
 
 
-![Quantum RF Entanger](http://i.imgur.com/Yz03uw0.png)
+![Quantum RF Entanger](http://i.imgur.com/UZqTA9c.png)
