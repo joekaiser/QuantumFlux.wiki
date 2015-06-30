@@ -14,4 +14,4 @@ Quibit Clusters are able to store RF internally to be used later. There are 5 ti
         Store: 312,500,000  Transfer: Infinite  
 
 
-![Quibit Cluster](http://i.imgur.com/RGndhVF.png)
+![Quibit Cluster](http://i.imgur.com/suooImj.png)
