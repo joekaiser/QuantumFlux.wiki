@@ -2,4 +2,4 @@ The Battlesuite is RF-powered armor. When 100% charged almost all damage will be
 
 The Battlesuite can be upgraded with special abilities. With a fully upgraded set, you will have Flight, Haste, Speed, Strength, Night vision, and Water breathing. Be cautious though, as powering those abilities has a small constant drain on the charge.
 
-![](http://imgur.com/snpni6f)
+![](http://i.imgur.com/snpni6f.png)
