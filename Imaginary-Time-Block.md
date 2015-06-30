@@ -1,0 +1,1 @@
+The Imaginary Time Block is able to increase the tick rate of other blocks around it. RF is required for it to run.
