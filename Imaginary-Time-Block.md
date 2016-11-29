@@ -1,4 +1,4 @@
-The Imaginary Time Block is able to increase the tick rate of other blocks around it. RF is required for it to run.
+The Imaginary Time Block is able to increase the tick rate of the crops around it. RF is required for it to run.
 Because of the nature of this block, it is advised not to use many of them.
 
 ![](http://i.imgur.com/DUjEgVa.png)
